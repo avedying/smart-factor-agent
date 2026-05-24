@@ -1,0 +1,26 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: smart-factory-agent
+
+agent:
+  max-retries: 3
+  planner:
+    max-steps: 3
+  llm:
+    provider: ark # mock | ark
+
+ark:
+  base-url: https://ark.cn-beijing.volces.com
+  api-path: /api/v3/responses
+  model: doubao-seed-1-8-251228
+  bearer-token: bebdcff0-5ce2-487b-9e8e-a5c6ec874962 # DO NOT commit real tokens; set env var instead
+  timeout-ms: 30000
+
+logging:
+  level:
+    root: INFO
+    com.example.smartfactory: INFO
+
